@@ -1,0 +1,10 @@
+streamlit
+pandas
+plotly
+sqlalchemy
+streamlit-autorefresh
+python-dotenv
+psycopg2-binary
+streamlit-theme
+leafmap
+geopandas
